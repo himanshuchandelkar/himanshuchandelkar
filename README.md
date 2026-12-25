@@ -3,7 +3,7 @@
 # Himanshu Chandelkar
 
 **B.Com (Computer Applications) Student**  
-Jaywanti Haksar Post Graduation College, Betul 
+Government Jaywanti Haksar Post Graduate College, Betul
 
 📍 Betul, Madhya Pradesh, India
 
@@ -19,7 +19,7 @@ Jaywanti Haksar Post Graduation College, Betul
 
 ## About Me
 
-I'm **Himanshu Chandelkar**, currently pursuing a **Bachelor of Commerce (Computer Applications)** at **Jaywanti Haksar Post Graduation College, Betul**.
+I'm **Himanshu Chandelkar**, currently pursuing a **Bachelor of Commerce (Computer Applications)** at **Government Jaywanti Haksar Post Graduate College, Betul**.
 
 My background combines commerce with computer applications, and I’m focused on building a strong foundation through my degree while developing practical skills through self-learning and hands-on exploration.
 
@@ -32,18 +32,13 @@ I enjoy understanding how things work, learning new concepts step by step, and i
 <table>
 <tr>
 <td width="35%"><strong>B.Com (Computer Applications)</strong></td>
-<td>Jaywanti Haksar Post Graduation College, Betul</td>
+<td>Government Jaywanti Haksar Post Graduate College, Betul</td>
 <td><strong>2025 – Present</strong></td>
 </tr>
 <tr>
 <td><strong>Higher Secondary (Class 12), Commerce</strong></td>
-<td>St. Thomas Mission HR. Sec. School, Amla</td>
+<td>St. Thomas Mission Higher Secondary School, Amla, MP</td>
 <td><strong>2023 – 2025</strong></td>
-</tr>
-<tr>
-<td><strong>Secondary School (Class 10)</strong></td>
-<td>St. Thomas Mission HR. Sec. School, Amla</td>
-<td><strong>2022 – 2023</strong></td>
 </tr>
 </table>
 
@@ -82,9 +77,9 @@ I enjoy understanding how things work, learning new concepts step by step, and i
 </a>
 
 <br><br>
-&nbsp;
-<a href="mailto:Work@himanshuchandelkar.in">
-  <img src="https://img.shields.io/badge/Email-Work%40Himanshuchandelkar.in-555555?style=for-the-badge&logo=mail&logoColor=white" alt="Email">
+
+<a href="mailto:work@himanshuchandelkar.in">
+  <img src="https://img.shields.io/badge/Email-work%40himanshuchandelkar.in-555555?style=for-the-badge&logo=mail&logoColor=white" alt="Email">
 </a>
 
 </div>
