@@ -2,92 +2,63 @@
 
 # Himanshu Chandelkar
 
-**B.Com (Computer Applications) Student**  
-Government Jaywanti Haksar Post Graduate College, Betul
-
-📍 Betul, Madhya Pradesh, India
+**B.Com. (Computer Applications) · Student**  
+Betul, Madhya Pradesh, India
 
 <br>
 
-<a href="https://himanshuchandelkar.in/">
-  <img src="https://img.shields.io/badge/MY%20WEBSITE-himanshuchandelkar.in-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Website">
+<a href="https://himanshuchandelkar.in">
+  <img src="https://img.shields.io/badge/WEBSITE-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+</a>
+&nbsp;
+<a href="https://himanshuchandelkar.in/Himanshu_Chandelkar_Resume.pdf">
+  <img src="https://img.shields.io/badge/RESUME-18181b?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume">
+</a>
+&nbsp;
+<a href="https://himanshuchandelkar.in/linkedin">
+  <img src="https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="mailto:work@himanshuchandelkar.in">
+  <img src="https://img.shields.io/badge/EMAIL-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm **Himanshu Chandelkar**, currently pursuing a **Bachelor of Commerce (Computer Applications)** at **Government Jaywanti Haksar Post Graduate College, Betul**.
+I'm a commerce and computer applications student based in Betul, Madhya Pradesh, India. Alongside my college coursework, I've completed hands-on DataCamp courses in Microsoft Excel (data cleaning, validation, Pivot Tables, lookup functions), Git, and GitHub, as well as Google courses in Gemini Enterprise and Google AI Studio. Outside of studies, I enjoy curating mood-driven music playlists on Spotify.
 
-My background combines commerce with computer applications, and I’m focused on building a strong foundation through my degree while developing practical skills through self-learning and hands-on exploration.
-
-I enjoy understanding how things work, learning new concepts step by step, and improving through consistent practice. This profile is a place to keep my digital presence simple and connected as I continue learning and growing.
+I'm reliable, ask direct questions when something is unclear, and finish what I start. I speak Hindi (native/bilingual) and English (professional working proficiency), and I'm open to remote or on-site internships and entry-level roles in finance, accounting, business operations, or data analytics.
 
 ---
 
 ## Education
 
-<table>
-<tr>
-<td width="35%"><strong>B.Com (Computer Applications)</strong></td>
-<td>Government Jaywanti Haksar Post Graduate College, Betul</td>
-<td><strong>2025 – Present</strong></td>
-</tr>
-<tr>
-<td><strong>Higher Secondary (Class 12), Commerce</strong></td>
-<td>St. Thomas Mission Higher Secondary School, Amla, MP</td>
-<td><strong>2023 – 2025</strong></td>
-</tr>
-</table>
+| Program | Institution | Period |
+| :--- | :--- | :--- |
+| **B.Com. (Computer Applications)** | Government Jaywanti Haksar Post Graduate College, Betul, Madhya Pradesh *(Barkatullah University)* | Jul 2025 – Jul 2028 |
+| **Higher Secondary (XII), Commerce** | St. Thomas Mission Higher Secondary School, Amla, Madhya Pradesh | Jun 2023 – Apr 2025 |
 
 ---
 
-## 🌐 Personal Website
+## Links
 
-<div align="center">
-
-<a href="https://himanshuchandelkar.in/">
-  <img src="https://img.shields.io/badge/himanshuchandelkar.in-OPEN%20WEBSITE-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Personal Website">
-</a>
-
-<br><br>
-
-**My main personal website and online profile.**
-
-</div>
+- **Website:** [https://himanshuchandelkar.in](https://himanshuchandelkar.in)
+- **LinkedIn:** [https://himanshuchandelkar.in/linkedin](https://himanshuchandelkar.in/linkedin)
+- **X:** [https://himanshuchandelkar.in/x](https://himanshuchandelkar.in/x)
+- **Instagram:** [https://himanshuchandelkar.in/instagram](https://himanshuchandelkar.in/instagram)
+- **Substack:** [https://himanshuchandelkar.in/substack](https://himanshuchandelkar.in/substack)
+- **Medium:** [https://himanshuchandelkar.in/medium](https://himanshuchandelkar.in/medium)
+- **Reddit:** [https://himanshuchandelkar.in/reddit](https://himanshuchandelkar.in/reddit)
+- **Spotify:** [https://himanshuchandelkar.in/spotify](https://himanshuchandelkar.in/spotify)
 
 ---
 
-## 🔗 Connect With Me
+## Contact
 
-<div align="center">
-
-<a href="https://www.instagram.com/himanshuchandelkar/">
-  <img src="https://img.shields.io/badge/Instagram-%40himanshuchandelkar-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-&nbsp;
-<a href="https://x.com/0x_HimanshuX">
-  <img src="https://img.shields.io/badge/X-%400x_HimanshuX-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/himanshuchandelkar/">
-  <img src="https://img.shields.io/badge/LinkedIn-himanshuchandelkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<br><br>
-
-<a href="mailto:work@himanshuchandelkar.in">
-  <img src="https://img.shields.io/badge/Email-work%40himanshuchandelkar.in-555555?style=for-the-badge&logo=mail&logoColor=white" alt="Email">
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-[**Website**](https://himanshuchandelkar.in) · [**LinkedIn**](https://www.linkedin.com/in/himanshuchandelkar/)
-
-</div>
+- **Work:** [work@himanshuchandelkar.in](mailto:work@himanshuchandelkar.in)
+- **Direct:** [direct@himanshuchandelkar.in](mailto:direct@himanshuchandelkar.in)
+- **Contact Page:** [https://himanshuchandelkar.in/email](https://himanshuchandelkar.in/email)
