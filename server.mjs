@@ -207,6 +207,21 @@ function renderMarkdown(md) {
       continue;
     }
 
+    if (/^<p\b/i.test(trimmed) && !/<\/p>\s*$/i.test(trimmed)) {
+      const block = [renderInline(line)];
+      i += 1;
+      while (i < lines.length) {
+        block.push(renderInline(lines[i]));
+        if (/<\/p>\s*$/i.test(lines[i].trim())) {
+          i += 1;
+          break;
+        }
+        i += 1;
+      }
+      html.push(block.join('\n'));
+      continue;
+    }
+
     if (/^<\/?(div|table|thead|tbody|tr|th|td|br|ul|ol|li|blockquote|details|summary|p|a|img)\b/i.test(trimmed)) {
       html.push(renderInline(line));
       i += 1;
@@ -238,10 +253,13 @@ function renderMarkdown(md) {
   return html.join('\n');
 }
 
-function buildPage(readmeRaw, view) {
+function buildPage(readmeRaw, view, theme) {
   const rendered = renderMarkdown(readmeRaw);
   const rawEscaped = escapeHtml(readmeRaw);
   const isRaw = view === 'raw';
+  const isLight = theme === 'light';
+  const viewParam = isRaw ? '&view=raw' : '';
+  const themeParam = isLight ? '&theme=light' : '';
 
   return `<!doctype html>
 <html lang="en">
@@ -250,21 +268,21 @@ function buildPage(readmeRaw, view) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>himanshuchandelkar / README.md</title>
   <style>
-    :root { color-scheme: dark; }
+    :root { color-scheme: ${isLight ? 'light' : 'dark'}; }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 28px 16px 48px;
-      background: #0d1117;
-      color: #e6edf3;
+      background: ${isLight ? '#f6f8fa' : '#0d1117'};
+      color: ${isLight ? '#1f2328' : '#e6edf3'};
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
       line-height: 1.6;
     }
     .shell {
       max-width: 920px;
       margin: 0 auto;
-      background: #0d1117;
-      border: 1px solid #30363d;
+      background: ${isLight ? '#ffffff' : '#0d1117'};
+      border: 1px solid ${isLight ? '#d0d7de' : '#30363d'};
       border-radius: 8px;
       overflow: hidden;
     }
@@ -274,44 +292,46 @@ function buildPage(readmeRaw, view) {
       justify-content: space-between;
       gap: 12px;
       padding: 10px 16px;
-      background: #161b22;
-      border-bottom: 1px solid #30363d;
+      background: ${isLight ? '#f6f8fa' : '#161b22'};
+      border-bottom: 1px solid ${isLight ? '#d0d7de' : '#30363d'};
       font-size: 13px;
     }
-    .repo {
-      font-weight: 600;
-      color: #e6edf3;
-    }
-    .repo span { color: #8b949e; font-weight: 400; }
-    .tabs { display: flex; gap: 6px; }
+    .repo { font-weight: 600; color: ${isLight ? '#1f2328' : '#e6edf3'}; }
+    .repo span { color: ${isLight ? '#59636e' : '#8b949e'}; font-weight: 400; }
+    .tabs { display: flex; align-items: center; gap: 6px; }
     .tab {
       text-decoration: none;
-      color: #c9d1d9;
+      color: ${isLight ? '#1f2328' : '#c9d1d9'};
       padding: 4px 10px;
       border-radius: 6px;
       border: 1px solid transparent;
       font-weight: 500;
     }
-    .tab:hover { background: #21262d; }
+    .tab:hover { background: ${isLight ? '#eaeef2' : '#21262d'}; }
     .tab.active {
-      background: #0d1117;
-      border-color: #30363d;
-      color: #10b981;
+      background: ${isLight ? '#ffffff' : '#0d1117'};
+      border-color: ${isLight ? '#d0d7de' : '#30363d'};
     }
     .readme { padding: 32px; }
+    .readme [align="center"] { text-align: center; }
+    .readme p[align="center"] {
+      text-align: center;
+      margin-top: 16px;
+      line-height: 2.2;
+    }
     .readme h1 {
-      margin: 16px 0 12px;
+      margin: 8px 0 12px;
       padding-bottom: 0.3em;
       font-size: 2em;
       font-weight: 600;
-      border-bottom: 1px solid #21262d;
+      border-bottom: 1px solid ${isLight ? '#d1d9e0b3' : '#21262d'};
     }
     .readme h2 {
       margin: 28px 0 14px;
       padding-bottom: 0.3em;
       font-size: 1.4em;
       font-weight: 600;
-      border-bottom: 1px solid #21262d;
+      border-bottom: 1px solid ${isLight ? '#d1d9e0b3' : '#21262d'};
     }
     .readme p { margin: 0 0 12px; }
     .readme ul { margin: 0 0 14px; padding-left: 1.5em; }
@@ -320,45 +340,37 @@ function buildPage(readmeRaw, view) {
       height: 1px;
       padding: 0;
       margin: 26px 0;
-      background-color: #21262d;
+      background-color: ${isLight ? '#d1d9e0' : '#21262d'};
       border: 0;
     }
-    .readme a { color: #10b981; text-decoration: none; }
+    .readme a { color: ${isLight ? '#0969da' : '#58a6ff'}; text-decoration: none; }
     .readme a:hover { text-decoration: underline; }
-    .readme img { max-width: 100%; vertical-align: middle; border-radius: 6px; }
-    .readme sub { color: #8b949e; font-size: 0.85em; }
+    .readme img { max-width: 100%; vertical-align: middle; }
+    .readme sub { color: ${isLight ? '#59636e' : '#8b949e'}; font-size: 0.85em; }
     .table-wrap { overflow-x: auto; margin: 12px 0 16px; }
-    .readme table {
-      width: 100%;
-      border-collapse: collapse;
-    }
+    .readme table { width: 100%; border-collapse: collapse; }
     .readme td, .readme th {
       padding: 9px 13px;
-      border: 1px solid #30363d;
+      border: 1px solid ${isLight ? '#d0d7de' : '#30363d'};
       vertical-align: top;
       font-size: 14px;
     }
-    .readme thead th { background: #161b22; font-weight: 600; }
-    .readme tbody tr:nth-child(even) { background: #161b2280; }
+    .readme thead th { background: ${isLight ? '#f6f8fa' : '#161b22'}; font-weight: 600; }
+    .readme tbody tr:nth-child(even) { background: ${isLight ? '#f6f8fa' : '#161b2280'}; }
     .readme code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 0.88em;
-      background: #6e768133;
+      background: ${isLight ? '#eff1f3' : '#6e768133'};
       padding: 0.15em 0.4em;
       border-radius: 4px;
     }
     .readme details {
       margin-top: 12px;
-      border: 1px solid #30363d;
+      border: 1px solid ${isLight ? '#d0d7de' : '#30363d'};
       border-radius: 6px;
       padding: 10px 14px;
-      background: #161b224d;
     }
-    .readme summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: #e6edf3;
-    }
+    .readme summary { cursor: pointer; font-weight: 600; }
     .raw {
       margin: 0;
       padding: 20px 24px;
@@ -367,8 +379,8 @@ function buildPage(readmeRaw, view) {
       line-height: 1.55;
       white-space: pre-wrap;
       word-break: break-word;
-      color: #c9d1d9;
-      background: #0d1117;
+      color: ${isLight ? '#1f2328' : '#c9d1d9'};
+      background: ${isLight ? '#ffffff' : '#0d1117'};
     }
     @media (max-width: 600px) {
       .readme { padding: 20px 16px; }
@@ -380,8 +392,9 @@ function buildPage(readmeRaw, view) {
     <div class="bar">
       <div class="repo">himanshuchandelkar <span>/ README.md</span></div>
       <nav class="tabs" aria-label="README view">
-        <a class="tab${isRaw ? '' : ' active'}" href="/">Preview</a>
-        <a class="tab${isRaw ? ' active' : ''}" href="/?view=raw">Raw</a>
+        <a class="tab${isRaw ? '' : ' active'}" href="/?view=preview${themeParam}">Preview</a>
+        <a class="tab${isRaw ? ' active' : ''}" href="/?view=raw${themeParam}">Raw</a>
+        <a class="tab" href="/?theme=${isLight ? 'dark' : 'light'}${viewParam}">${isLight ? 'Dark' : 'Light'}</a>
       </nav>
     </div>
     ${isRaw ? `<pre class="raw">${rawEscaped}</pre>` : `<article class="readme">${rendered}</article>`}
@@ -401,8 +414,9 @@ const server = http.createServer(async (req, res) => {
     }
     const raw = await fs.readFile(README_PATH, 'utf8');
     const view = reqUrl.searchParams.get('view') === 'raw' ? 'raw' : 'preview';
+    const theme = reqUrl.searchParams.get('theme') === 'light' ? 'light' : 'dark';
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
-    res.end(buildPage(raw, view));
+    res.end(buildPage(raw, view, theme));
   } catch (err) {
     res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end(`Failed to load README.md: ${err instanceof Error ? err.message : 'Unknown error'}`);

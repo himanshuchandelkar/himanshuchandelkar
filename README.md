@@ -5,23 +5,23 @@
 **B.Com. (Computer Applications) · Student**  
 Betul, Madhya Pradesh, India
 
-<br>
-
-<a href="https://himanshuchandelkar.in">
-  <img src="https://img.shields.io/badge/WEBSITE-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
-</a>
-&nbsp;
-<a href="https://himanshuchandelkar.in/Himanshu_Chandelkar_Resume.pdf">
-  <img src="https://img.shields.io/badge/RESUME-18181b?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume">
-</a>
-&nbsp;
-<a href="https://himanshuchandelkar.in/linkedin">
-  <img src="https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-&nbsp;
-<a href="mailto:work@himanshuchandelkar.in">
-  <img src="https://img.shields.io/badge/EMAIL-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+<p align="center">
+  <a href="https://himanshuchandelkar.in">
+    <img src="https://img.shields.io/badge/WEBSITE-3f3f46?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+  </a>
+  &nbsp;
+  <a href="https://himanshuchandelkar.in/Himanshu_Chandelkar_Resume.pdf">
+    <img src="https://img.shields.io/badge/RESUME-3f3f46?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume">
+  </a>
+  &nbsp;
+  <a href="https://himanshuchandelkar.in/linkedin">
+    <img src="https://img.shields.io/badge/LINKEDIN-3f3f46?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:work@himanshuchandelkar.in">
+    <img src="https://img.shields.io/badge/EMAIL-3f3f46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
 </div>
 
